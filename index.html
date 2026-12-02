@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internship Board</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Internship Board</h1>
+  <p>Find your perfect internship</p>
+</header>
+
+<main>
+  <input type="search" id="search" placeholder="Search internship... Eg. Frontend" aria-label="Search internships">
+
+  <div class="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="remote">Remote</button>
+    <button data-filter="onsite">Onsite</button>
+    <button data-filter="paid">Paid</button>
+  </div>
+
+  <section class="board" id="board">
+    <!-- JS se card yaha aayenge -->
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
